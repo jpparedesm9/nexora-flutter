@@ -1,0 +1,11 @@
+name: nexora_flutter_workspace
+description: Workspace of the Nexora packages for Dart and Flutter. Not published.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - nexora_client
+  - nexora_flutter
+  - nexora_flutter/example
